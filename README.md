@@ -20,7 +20,7 @@ The program gives hints like "greater than" or "smaller than" after each guess a
 ## How to Run
 1. Install Python
 2. Run the file using:
-   python Guess The Number.py
+   python guess_the_number.py
 
 ## Author
 Class 12 student | Learning Python 🚀
